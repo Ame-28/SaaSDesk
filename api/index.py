@@ -39,14 +39,14 @@ Always use markdown formatting with the exact section headings shown above. Be t
 def user_prompt_for(ticket: TicketRecord) -> str:
     return f"""Please analyze and respond to the following IT support ticket:
 
-Ticket ID: {ticket.ticket_id}
-Reported By: {ticket.reported_by}
-Issue Category: {ticket.issue_category}
-Submitted Date: {ticket.submitted_date}
+    Ticket ID: {ticket.ticket_id}
+    Reported By: {ticket.reported_by}
+    Issue Category: {ticket.issue_category}
+    Submitted Date: {ticket.submitted_date}
 
-Issue Description:
-{ticket.issue_description}
-"""
+    Issue Description:
+    {ticket.issue_description}
+    """
 
 
 @app.post("/api")
